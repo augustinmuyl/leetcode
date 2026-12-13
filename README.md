@@ -16,6 +16,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/augustinmuyl/leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/augustinmuyl/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/augustinmuyl/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/augustinmuyl/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1167-minimum-cost-to-connect-sticks](https://github.com/augustinmuyl/leetcode/tree/main/1167-minimum-cost-to-connect-sticks/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -62,6 +63,7 @@
 | [0070-climbing-stairs](https://github.com/augustinmuyl/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/augustinmuyl/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0509-fibonacci-number](https://github.com/augustinmuyl/leetcode/tree/main/0509-fibonacci-number/) | Easy |
+| [0746-min-cost-climbing-stairs](https://github.com/augustinmuyl/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
